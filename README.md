@@ -15,7 +15,7 @@ row)](#query-4-where-correlated-subquery-running-multiple-times-once-for-each-ou
 
 
 ## Summary
-This project is a collection of more advanced SQL queries using subqueries, aggregate functions, and different types of joins. The queries focused on retrieving and analyzing customer payment data from a MySQL database. Worked with IN, NOT EXISTS, correlated subqueries, and inline views, while rewriting subqueries using INNER JOIN and LEFT JOIN to understand different ways of retrieving the same data.
+This project is a sales database that builds on the design table from the previous assignment. It creates a shell of tables and columns pulling from a sample of a receipt from a retail clothing store. It contains 11 tables each with various coulumns contatining information about items, customers, employees and the store. 
 
 ## List of New Concepts Used 
 - IN Operator & Subqueries: Used subqueries in the WHERE clause to retrieve payments belonging to customers associated with a specific store.
